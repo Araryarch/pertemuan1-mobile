@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">kalkulatorLuas</string>
+    <string name="app_name">Kalkulator Luas Persegi Panjang</string>
+    <string name="hint_panjang">Masukkan panjang</string>
+    <string name="hint_lebar">Masukkan lebar</string>
+    <string name="hitung">Hitung Luas</string>
+    <string name="hasil">Hasil: %1$s</string>
+    <string name="input_error_message">Masukkan panjang dan lebar terlebih dahulu</string>
 </resources>
